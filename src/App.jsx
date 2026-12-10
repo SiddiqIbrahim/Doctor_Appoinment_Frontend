@@ -14,7 +14,6 @@ import Availability from "./pages/docterPages/Availability";
 import UserProfile from "./pages/userPages/UserProfile";
 import Appoinment from "./pages/userPages/Appoinment";
 import MyPatients from "./pages/docterPages/MyPatients";
-import UserPrescription from "./pages/userPages/userPrescription";
 import ManageUser from "./pages/adminPage/ManageUser";
 import ManageDoctors from "./pages/adminPage/ManageDoctors";
 import Commision from "./pages/adminPage/Commision";
@@ -25,6 +24,7 @@ import SettingPage from "./pages/adminPage/SettingPage";
 import { SettingsProvider } from "./context/SettingsContext";
 import UserDashboard from "./pages/userPages/UserDashboard";
 import DoctorDashboard from "./pages/docterPages/DoctorDashboard";
+import UserPrescription from "./pages/userPages/UserPrescription"
 
 const App = () => {
   return (
@@ -41,7 +41,7 @@ const App = () => {
               <Route path="doctors" element={<FindDoctors />} />
               <Route path="userProfile" element={<UserProfile />} />
               <Route path="appointments" element={<Appoinment />} />
-              <Route path="userPrescription" element={<UserPrescription />} />
+              <Route path="userPrescription" element={<UserPrescription/>} />
               <Route path="notification" element={<UserNotifications />} />
               <Route path="notifications" element={<UserNotifications />} />
             </Route>
