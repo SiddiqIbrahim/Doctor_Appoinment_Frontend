@@ -80,6 +80,8 @@ const AuthProvider = ({ children }) => {
       throw customErr;
     }
   };
+
+  
   const checkAuth = async () => {
     console.log("hello");
 
